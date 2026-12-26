@@ -31,7 +31,7 @@
     "geojson-antimeridian-cut": "^0.1.0",
     "leaflet": "^1.9.4",
     "leaflet.geodesic": "^2.7.2",
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "proj4": "^2.23.0",
     "proj4leaflet": "^1.0.2",
     "topojson-client": "^3.1.0",
